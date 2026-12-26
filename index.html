@@ -1,0 +1,36 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tic Tac Toe - Arnab Das</title>
+<style>
+body{font-family:sans-serif;background:#111;color:#fff;margin:0;padding:20px;text-align:center}
+#board{display:grid;grid-template-columns:repeat(3,90px);gap:10px;justify-content:center;margin:25px 0}
+.cell{width:90px;height:90px;background:#222;border-radius:16px;font-size:44px;font-weight:bold;display:flex;align-items:center;justify-content:center;cursor:pointer}
+button{padding:14px 24px;border:none;border-radius:14px;background:#00c853;color:#fff;font-size:16px;font-weight:bold}
+#status{font-size:20px;min-height:28px}
+</style></head><body>
+<h1>Tic Tac Toe</h1><div id="status">X ki baari</div>
+<div id="board"></div>
+<button onclick="reset()">Restart</button>
+<p style="opacity:.6">By Arnab Das</p>
+<script>
+let cells=Array(9).fill(''),turn='X',over=false;
+const wins=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+function draw(){
+ board.innerHTML=cells.map((c,i)=>'<div class="cell" onclick="play('+i+')">'+c+'</div>').join('');
+}
+function play(i){
+ if(cells[i]||over)return;
+ cells[i]=turn;draw();
+ if(wins.some(w=>w.every(j=>cells[j]==turn))){
+   status.textContent=turn+' jeet gaya! 🎉';over=true;return;
+ }
+ if(!cells.includes('')){status.textContent='Draw!';over=true;return}
+ turn=turn=='X'?'O':'X';
+ status.textContent=turn+' ki baari';
+}
+function reset(){
+ cells=Array(9).fill('');turn='X';over=false;
+ status.textContent='X ki baari';draw();
+}
+draw();
+</script></body></html>
