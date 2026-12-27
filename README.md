@@ -1,10 +1,25 @@
-# Tic Tac Toe
+<div align="center">
 
-🚀 **Live Demo:** https://arnabdas789.github.io/tic-tac-toe/
+# ⚡ Tic Tac Toe
+### Classic 2-player Tic Tac Toe game built with HTML, CSS & JavaScript
 
-![Screenshot](https://image.thum.io/get/width/800/https://arnabdas789.github.io/tic-tac-toe/)
+<p>
+  <a href="https://arnabdas789.github.io/tic-tac-toe/"><img src="https://img.shields.io/badge/Live_Demo-Launch-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/ArnabX_App_Store-Explore-8B5CF6?style=for-the-badge" /></a>
+  <img src="https://img.shields.io/badge/Tech-HTML-0ea5e9?style=for-the-badge" />
+</p>
 
-Classic 2-player Tic Tac Toe game. Built with HTML, CSS & JavaScript by Arnab Das.
+</div>
 
-## Demo
-https://arnabdas789.github.io/tic-tac-toe/
+---
+
+### 🚀 Quick Links
+- **Live Web App:** [https://arnabdas789.github.io/tic-tac-toe/](https://arnabdas789.github.io/tic-tac-toe/)
+- **Source Code:** [https://github.com/arnabdas789/tic-tac-toe](https://github.com/arnabdas789/tic-tac-toe)
+- **Ecosystem Hub:** [31-Pillar ArnabX Ecosystem](https://github.com/arnabdas789)
+
+---
+
+<div align="center">
+  Built with ⚡ by <a href="https://github.com/arnabdas789">Arnab Das</a>
+</div>
